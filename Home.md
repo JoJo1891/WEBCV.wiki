@@ -13,5 +13,14 @@ Ce projet comporte plusieurs technologies:
 * Toute la doc sur [FosElasticaBundle](https://github.com/FriendsOfSymfony/FOSElasticaBundle) 
 * Toute la doc sur [Matérialize](https://materializecss.com)
 
-## Installation
+## Mise en route
+
+* Utiliser Docker-compose up pour utiliser docker et créer votre environnement de travail
+                                          ou
+* Utiliser la méthode Sans docker en suivants le documentations des différents services. 
+
+## Versions et dépendances 
+
+* Elasticsearch Version 7.10
+* Symfony 5.1.8
 
